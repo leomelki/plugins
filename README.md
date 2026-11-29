@@ -23,6 +23,7 @@ from the plugin catalogue in **Settings → Advanced → Plugins**.
 | [`plugins/fanarttv`](plugins/fanarttv/README.md) | `fliks.fanarttv`: artist images and album covers from Fanart.tv | AGPL-3.0-or-later |
 | [`plugins/music-lists`](plugins/music-lists/README.md) | `fliks.musiclists`: follow the albums and tracks of ListenBrainz, Last.fm, Spotify, Deezer and MusicBrainz lists | AGPL-3.0-or-later |
 | [`plugins/lrclib`](plugins/lrclib/README.md) | `fliks.lrclib`: synced and plain lyrics from LRCLIB | AGPL-3.0-or-later |
+| [`plugins/bookinfo`](plugins/bookinfo/README.md) | `fliks.bookinfo`: book works and the volumes of a series from a bookinfo server | AGPL-3.0-or-later |
 
 [`crates/provider-common`](crates/provider-common) holds what several provider plugins share (language
 codes, the HTTP status mapping, the book and comic models and ISBN); it is a library, not a plugin. Each provider

@@ -201,6 +201,17 @@
           "jsonpath": "$.package[?(@.name.value=='fk-plugin-lrclib')].version"
         }
       ]
+    },
+    "plugins/bookinfo": {
+      "release-type": "rust",
+      "component": "bookinfo",
+      "extra-files": [
+        {
+          "type": "toml",
+          "path": "/Cargo.lock",
+          "jsonpath": "$.package[?(@.name.value=='fk-plugin-bookinfo')].version"
+        }
+      ]
     }
   }
 }

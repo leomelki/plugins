@@ -1396,6 +1396,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "fk-plugin-mdblist"
+version = "0.1.0"
+dependencies = [
+ "fliks-plugin-sdk",
+ "serde_json",
+ "watched-sync",
+]
+
+[[package]]
 name = "fk-plugin-metron"
 version = "1.0.0"
 dependencies = [
@@ -1451,6 +1460,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "fk-plugin-simkl"
+version = "0.1.0"
+dependencies = [
+ "fliks-plugin-sdk",
+ "serde_json",
+ "watched-sync",
+]
+
+[[package]]
 name = "fk-plugin-thexem"
 version = "1.0.0"
 dependencies = [
@@ -1470,6 +1488,15 @@ dependencies = [
  "provider-common",
  "serde_json",
  "url",
+]
+
+[[package]]
+name = "fk-plugin-trakt"
+version = "0.1.0"
+dependencies = [
+ "fliks-plugin-sdk",
+ "serde_json",
+ "watched-sync",
 ]
 
 [[package]]
@@ -1496,8 +1523,8 @@ dependencies = [
 
 [[package]]
 name = "fliks-engine-core"
-version = "1.30.4"
-source = "git+https://github.com/fliks-app/engine?tag=v1.30.4#771427955c933e15a741a70303247695960eec33"
+version = "1.33.1"
+source = "git+https://github.com/fliks-app/engine?tag=v1.33.1#19b739b1fc3071674c1c9c2d97aaa460327e89bf"
 dependencies = [
  "serde",
  "serde_json",
@@ -1507,8 +1534,8 @@ dependencies = [
 
 [[package]]
 name = "fliks-plugin-manifest"
-version = "7.2.1"
-source = "git+https://github.com/fliks-app/fliks?tag=v7.2.1#56c7b84795a627738af39455375918e2010d6779"
+version = "7.3.1"
+source = "git+https://github.com/fliks-app/fliks?rev=78fe3eb11951dd558ab2d05551b60cdadd07843f#78fe3eb11951dd558ab2d05551b60cdadd07843f"
 dependencies = [
  "base64 0.23.1",
  "ed25519-dalek 3.0.0",
@@ -1525,7 +1552,7 @@ dependencies = [
 [[package]]
 name = "fliks-plugin-route"
 version = "0.1.0"
-source = "git+https://github.com/fliks-app/fliks?tag=v7.2.1#56c7b84795a627738af39455375918e2010d6779"
+source = "git+https://github.com/fliks-app/fliks?rev=78fe3eb11951dd558ab2d05551b60cdadd07843f#78fe3eb11951dd558ab2d05551b60cdadd07843f"
 dependencies = [
  "fancy-regex",
 ]
@@ -1533,7 +1560,7 @@ dependencies = [
 [[package]]
 name = "fliks-plugin-sdk"
 version = "0.1.0"
-source = "git+https://github.com/fliks-app/fliks?tag=v7.2.1#56c7b84795a627738af39455375918e2010d6779"
+source = "git+https://github.com/fliks-app/fliks?rev=78fe3eb11951dd558ab2d05551b60cdadd07843f#78fe3eb11951dd558ab2d05551b60cdadd07843f"
 dependencies = [
  "axum",
  "base64 0.23.1",
@@ -1557,17 +1584,19 @@ dependencies = [
 [[package]]
 name = "fliks-plugin-sdk-provider"
 version = "0.1.0"
-source = "git+https://github.com/fliks-app/fliks?tag=v7.2.1#56c7b84795a627738af39455375918e2010d6779"
+source = "git+https://github.com/fliks-app/fliks?rev=78fe3eb11951dd558ab2d05551b60cdadd07843f#78fe3eb11951dd558ab2d05551b60cdadd07843f"
 dependencies = [
  "fliks-plugin-sdk",
+ "serde",
+ "serde_json",
  "wasip2",
  "wit-bindgen 0.63.0",
 ]
 
 [[package]]
 name = "fliks-server"
-version = "7.2.1"
-source = "git+https://github.com/fliks-app/fliks?tag=v7.2.1#56c7b84795a627738af39455375918e2010d6779"
+version = "7.3.1"
+source = "git+https://github.com/fliks-app/fliks?rev=78fe3eb11951dd558ab2d05551b60cdadd07843f#78fe3eb11951dd558ab2d05551b60cdadd07843f"
 dependencies = [
  "aes-gcm",
  "anyhow",
@@ -1597,6 +1626,7 @@ dependencies = [
  "httpdate",
  "hyper",
  "hyper-util",
+ "if-addrs",
  "image",
  "jsonwebtoken",
  "kepub",
@@ -1641,8 +1671,8 @@ dependencies = [
 
 [[package]]
 name = "fliks_domain"
-version = "7.2.1"
-source = "git+https://github.com/fliks-app/fliks?tag=v7.2.1#56c7b84795a627738af39455375918e2010d6779"
+version = "7.3.1"
+source = "git+https://github.com/fliks-app/fliks?rev=78fe3eb11951dd558ab2d05551b60cdadd07843f#78fe3eb11951dd558ab2d05551b60cdadd07843f"
 dependencies = [
  "chrono",
  "encoding_rs",
@@ -2272,6 +2302,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "if-addrs"
+version = "0.15.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "c0a05c691e1fae256cf7013d99dad472dc52d5543322761f83ec8d47eab40d2b"
+dependencies = [
+ "libc",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
 name = "image"
 version = "0.25.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2417,8 +2457,8 @@ dependencies = [
 
 [[package]]
 name = "kepub"
-version = "7.2.1"
-source = "git+https://github.com/fliks-app/fliks?tag=v7.2.1#56c7b84795a627738af39455375918e2010d6779"
+version = "7.3.1"
+source = "git+https://github.com/fliks-app/fliks?rev=78fe3eb11951dd558ab2d05551b60cdadd07843f#78fe3eb11951dd558ab2d05551b60cdadd07843f"
 dependencies = [
  "encoding_rs",
  "percent-encoding",
@@ -5058,6 +5098,14 @@ dependencies = [
  "futures",
  "tracing",
  "wasmtime",
+]
+
+[[package]]
+name = "watched-sync"
+version = "0.1.0"
+dependencies = [
+ "fliks-plugin-sdk",
+ "serde_json",
 ]
 
 [[package]]

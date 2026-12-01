@@ -13,9 +13,8 @@ use crate::grab::{
 use crate::util::{decode_html_entities, js_number, now_ms, parse_date_ms};
 use fliks_plugin_sdk::bindings::fliks::plugin::types::{
     AcquisitionEvent, Failed, Family, GrabMethod, Imported, IngestOrigin, IngestRequest,
-    IngestResult,
-    QueueEntry, QueueState, RefusalClass, ResolveQuery, SkipReason, StalledRemoved, TransferMode,
-    UnitRef, WantDecision,
+    IngestResult, QueueEntry, QueueState, RefusalClass, ResolveQuery, SkipReason, StalledRemoved,
+    TransferMode, UnitRef, WantDecision,
 };
 use fliks_plugin_sdk::host;
 use regex::Regex;

@@ -1566,8 +1566,8 @@ dependencies = [
 
 [[package]]
 name = "fliks-engine-core"
-version = "1.35.2"
-source = "git+https://github.com/fliks-app/engine?tag=v1.35.2#7de0e560a167e9da800b4c56564fb46dbfaa232b"
+version = "1.36.1"
+source = "git+https://github.com/fliks-app/engine?tag=v1.36.1#1e4787879077dea7e738e4039e31933bc42e3aa2"
 dependencies = [
  "dolby_vision",
  "serde",
@@ -1578,8 +1578,8 @@ dependencies = [
 
 [[package]]
 name = "fliks-plugin-manifest"
-version = "7.3.1"
-source = "git+https://github.com/fliks-app/fliks?rev=8cea86bcf5d3faa048f4481f9b376aab4544f26f#8cea86bcf5d3faa048f4481f9b376aab4544f26f"
+version = "7.4.0"
+source = "git+https://github.com/fliks-app/fliks?tag=v7.4.0#e85184cc89665a32d28bdf6d79f804b00c739ff4"
 dependencies = [
  "base64 0.23.1",
  "ed25519-dalek 3.0.0",
@@ -1596,7 +1596,7 @@ dependencies = [
 [[package]]
 name = "fliks-plugin-route"
 version = "0.1.0"
-source = "git+https://github.com/fliks-app/fliks?rev=8cea86bcf5d3faa048f4481f9b376aab4544f26f#8cea86bcf5d3faa048f4481f9b376aab4544f26f"
+source = "git+https://github.com/fliks-app/fliks?tag=v7.4.0#e85184cc89665a32d28bdf6d79f804b00c739ff4"
 dependencies = [
  "fancy-regex",
 ]
@@ -1604,7 +1604,7 @@ dependencies = [
 [[package]]
 name = "fliks-plugin-sdk"
 version = "0.1.0"
-source = "git+https://github.com/fliks-app/fliks?rev=8cea86bcf5d3faa048f4481f9b376aab4544f26f#8cea86bcf5d3faa048f4481f9b376aab4544f26f"
+source = "git+https://github.com/fliks-app/fliks?tag=v7.4.0#e85184cc89665a32d28bdf6d79f804b00c739ff4"
 dependencies = [
  "axum",
  "base64 0.23.1",
@@ -1628,7 +1628,7 @@ dependencies = [
 [[package]]
 name = "fliks-plugin-sdk-provider"
 version = "0.1.0"
-source = "git+https://github.com/fliks-app/fliks?rev=8cea86bcf5d3faa048f4481f9b376aab4544f26f#8cea86bcf5d3faa048f4481f9b376aab4544f26f"
+source = "git+https://github.com/fliks-app/fliks?tag=v7.4.0#e85184cc89665a32d28bdf6d79f804b00c739ff4"
 dependencies = [
  "fliks-plugin-sdk",
  "serde",
@@ -1639,8 +1639,8 @@ dependencies = [
 
 [[package]]
 name = "fliks-server"
-version = "7.3.1"
-source = "git+https://github.com/fliks-app/fliks?rev=8cea86bcf5d3faa048f4481f9b376aab4544f26f#8cea86bcf5d3faa048f4481f9b376aab4544f26f"
+version = "7.4.0"
+source = "git+https://github.com/fliks-app/fliks?tag=v7.4.0#e85184cc89665a32d28bdf6d79f804b00c739ff4"
 dependencies = [
  "aes-gcm",
  "anyhow",
@@ -1715,8 +1715,8 @@ dependencies = [
 
 [[package]]
 name = "fliks_domain"
-version = "7.3.1"
-source = "git+https://github.com/fliks-app/fliks?rev=8cea86bcf5d3faa048f4481f9b376aab4544f26f#8cea86bcf5d3faa048f4481f9b376aab4544f26f"
+version = "7.4.0"
+source = "git+https://github.com/fliks-app/fliks?tag=v7.4.0#e85184cc89665a32d28bdf6d79f804b00c739ff4"
 dependencies = [
  "chrono",
  "encoding_rs",
@@ -2507,8 +2507,8 @@ dependencies = [
 
 [[package]]
 name = "kepub"
-version = "7.3.1"
-source = "git+https://github.com/fliks-app/fliks?rev=8cea86bcf5d3faa048f4481f9b376aab4544f26f#8cea86bcf5d3faa048f4481f9b376aab4544f26f"
+version = "7.4.0"
+source = "git+https://github.com/fliks-app/fliks?tag=v7.4.0#e85184cc89665a32d28bdf6d79f804b00c739ff4"
 dependencies = [
  "encoding_rs",
  "percent-encoding",

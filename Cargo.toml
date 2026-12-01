@@ -2,14 +2,13 @@
 resolver = "3"
 members = ["plugins/download", "plugins/notify", "plugins/openlibrary", "plugins/tmdb", "plugins/bnf", "plugins/googlebooks", "plugins/tvdb", "plugins/audible", "plugins/audnexus", "xtask", "crates/provider-common", "crates/direct-source", "plugins/gutenberg", "plugins/librivox", "plugins/metron", "plugins/comicvine", "plugins/thexem", "plugins/musicbrainz", "plugins/fanarttv", "plugins/music-lists", "plugins/lrclib", "crates/watched-sync", "plugins/trakt", "plugins/simkl", "plugins/mdblist"]
 
-# One core pin of fliks-app/fliks for every plugin; raising it rebuilds them all.
-# A rev until fliks 7.4.0 (the `watched` interface) is released: back to its tag then.
+# One core tag of fliks-app/fliks for every plugin; raising it rebuilds them all.
 [workspace.dependencies]
-fliks-plugin-sdk = { git = "https://github.com/fliks-app/fliks", rev = "8cea86bcf5d3faa048f4481f9b376aab4544f26f" }
-fliks-plugin-sdk-provider = { git = "https://github.com/fliks-app/fliks", rev = "8cea86bcf5d3faa048f4481f9b376aab4544f26f" }
-fliks-plugin-manifest = { git = "https://github.com/fliks-app/fliks", rev = "8cea86bcf5d3faa048f4481f9b376aab4544f26f" }
-fliks_domain = { git = "https://github.com/fliks-app/fliks", rev = "8cea86bcf5d3faa048f4481f9b376aab4544f26f" }
-fliks-plugin-route = { git = "https://github.com/fliks-app/fliks", rev = "8cea86bcf5d3faa048f4481f9b376aab4544f26f" }
+fliks-plugin-sdk = { git = "https://github.com/fliks-app/fliks", tag = "v7.4.0" }
+fliks-plugin-sdk-provider = { git = "https://github.com/fliks-app/fliks", tag = "v7.4.0" }
+fliks-plugin-manifest = { git = "https://github.com/fliks-app/fliks", tag = "v7.4.0" }
+fliks_domain = { git = "https://github.com/fliks-app/fliks", tag = "v7.4.0" }
+fliks-plugin-route = { git = "https://github.com/fliks-app/fliks", tag = "v7.4.0" }
 
 [profile.release]
 opt-level = "z"
